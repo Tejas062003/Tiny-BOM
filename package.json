@@ -1,0 +1,14 @@
+{
+	"name": "tiny-bom",
+	"license": "GPL-2.0-or-later",
+	"version": "0.1.0",
+	"private": true,
+	"description": "A small live model of Mumbai airport.",
+	"type": "module",
+	"scripts": {
+		"start": "node scripts/dev.mjs",
+		"serve": "node server.mjs",
+		"test": "node test.mjs"
+	},
+	"engines": { "node": ">=20" }
+}

@@ -1,0 +1,29 @@
+Tiny BOM
+A small live model of Chhatrapati Shivaji Maharaj International Airport, Mumbai.
+
+Modified from Tiny BLR (https://github.com/notacp/tiny-blr) on 16 December 2026: moved to Mumbai (VABB), crossing
+runways, a new OpenStreetMap request, and Bengaluru's scenery, ground pictures and deployment files removed.
+
+Copyright (C) 2026 Pradyumn Khanchandani
+
+This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public
+License as published by the Free Software Foundation, either version 2 of the License, or (at your option) any
+later version. It is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the
+implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See LICENSE for the licence's full text.
+
+The X-Plane Scenery Gateway's airport data, and what is derived from it (below), is under GPL version 2 only: the
+Gateway's terms for uploads (https://gateway.x-plane.com/docs/TermsAndConditionsForUploadOfAirportScenery.pdf) grant
+use "under the terms of the Gnu Public License version 2", with no "or later". This project's own code is version 2
+or later, so the two can be combined under version 2.
+
+Not affiliated with the airport, its operator or any airline. Not for navigation.
+
+
+What is not ours
+================
+
+- three.js (public/vendor/three.min.js): MIT licence, see public/vendor/three.LICENSE.txt.
+- Map data (c) OpenStreetMap contributors, Open Database Licence 1.0.
+- X-Plane Scenery Gateway layout, if fetched with tools/data/xplane.mjs: GNU GPL version 2 only.
+- Flight data, fetched while the page runs: adsb.lol (ODbL 1.0), adsb.fi, VRS standing data (CC0),
+  aviationweather.gov, Open-Meteo (CC BY 4.0).
