@@ -1,0 +1,54 @@
+#!/bin/sh
+# Puts the files, uploaded loose to GitHub, back into their folders. Run by Render before the site starts.
+set -e
+mkdir -p public public/models public/shared public/vendor scripts src tools/data 
+cp aircraft3d.js public/aircraft3d.js
+cp app.js public/app.js
+cp basemap.js public/basemap.js
+cp boundaries.js public/boundaries.js
+cp ground.js public/ground.js
+cp index.html public/index.html
+cp lights.js public/lights.js
+cp models.js public/models.js
+cp vehicles.json public/models/vehicles.json
+cp motion.js public/motion.js
+cp pace.js public/pace.js
+cp parking.js public/parking.js
+cp plane.js public/plane.js
+cp polygon.js public/polygon.js
+cp props.js public/props.js
+cp separation.js public/separation.js
+cp service.js public/service.js
+cp airframes.js public/shared/airframes.js
+cp cards.js public/shared/cards.js
+cp footprint.js public/shared/footprint.js
+cp geo.js public/shared/geo.js
+cp landmarks.js public/shared/landmarks.js
+cp laws.js public/shared/laws.js
+cp layout.js public/shared/layout.js
+cp line.js public/shared/line.js
+cp net.js public/shared/net.js
+cp skips.js public/shared/skips.js
+cp types.js public/shared/types.js
+cp visit.js public/shared/visit.js
+cp textures.js public/textures.js
+cp tiles.js public/tiles.js
+cp traffic.js public/traffic.js
+cp three.LICENSE.txt public/vendor/three.LICENSE.txt
+cp three.min.js public/vendor/three.min.js
+cp view.js public/view.js
+cp weather.js public/weather.js
+cp yard.js public/yard.js
+cp dev.mjs scripts/dev.mjs
+cp config.mjs src/config.mjs
+cp feeds.mjs src/feeds.mjs
+cp graph.mjs src/graph.mjs
+cp ground.mjs src/ground.mjs
+cp live.mjs src/live.mjs
+cp osm.mjs src/osm.mjs
+cp pace.mjs src/pace.mjs
+cp paths.mjs src/paths.mjs
+cp taxi-history.mjs src/taxi-history.mjs
+cp world.mjs src/world.mjs
+cp xplane-src.mjs src/xplane.mjs
+cp xplane.mjs tools/data/xplane.mjs

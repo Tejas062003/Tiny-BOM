@@ -1,8 +1,8 @@
-# Hosting on Render (render.com): New > Blueprint, then choose the repository holding this folder's contents.
+# Hosting on Render (render.com): New > Blueprint, then choose this repository.
 services:
   - type: web
     name: tiny-bom
     runtime: node
     plan: free
-    buildCommand: node tools/data/xplane.mjs || echo "stand detail skipped"
+    buildCommand: sh arrange.sh && (node tools/data/xplane.mjs || echo "stand detail skipped")
     startCommand: node server.mjs
